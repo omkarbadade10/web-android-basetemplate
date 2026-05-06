@@ -9,6 +9,9 @@ export default function WebLayout({ children }: any) {
   { name: 'Dashboard', path: '/dashboard' },
   { name: 'Tab 1', path: '/tab1' },
   { name: 'Tab 2', path: '/tab2' },
+  { name: 'Tab 3', path: '/tab3' },
+  { name: 'Tab 4', path: '/tab4' }
+ 
 ];
 
   return (

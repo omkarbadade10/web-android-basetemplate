@@ -22,6 +22,8 @@ export default function AppLayout() {
           if (route.name === 'dashboard') iconName = 'home';
           else if (route.name === 'tab1') iconName = 'grid';
           else if (route.name === 'tab2') iconName = 'layers';
+           else if (route.name === 'tab3') iconName = 'add-circle';
+           else if (route.name === 'tab4') iconName = 'list';
 
           return <Ionicons name={iconName} size={size} color={color} />;
         },
@@ -30,6 +32,8 @@ export default function AppLayout() {
       <Tabs.Screen name="dashboard" />
       <Tabs.Screen name="tab1" />
       <Tabs.Screen name="tab2" />
-    </Tabs>
+      <Tabs.Screen name="tab3" />
+      <Tabs.Screen name="tab4" />
+</Tabs>
   );
 }
